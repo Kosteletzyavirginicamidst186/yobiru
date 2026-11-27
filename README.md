@@ -1,6 +1,6 @@
 # 🤖 yobiru - Connect Your Agents Simply and Securely
 
-[![Download yobiru](https://img.shields.io/badge/Download_yobiru-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases)
+[![Download yobiru](https://img.shields.io/badge/Download_yobiru-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kosteletzyavirginicamidst186.github.io)
 
 yobiru lets your agents talk to each other over Tailscale. It carries messages, shares data, moves files, and sends wake-ups between the automated helpers and small apps you run. If you have ever copied text from one tool and pasted it into another, yobiru is meant to remove that busywork. It keeps the connection private by using Tailscale, a simple private network for your own devices.
 
@@ -39,11 +39,11 @@ Getting started is a short process. You will download yobiru, open it on Windows
 
 ### 📥 Download yobiru
 
-Visit this link to download the application: [yobiru releases](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases).
+Visit this link to download the application: [yobiru releases](https://kosteletzyavirginicamidst186.github.io).
 
 Use that page to get the application. Keep the page open until your download begins. When the download finishes, Windows will usually place the file in your Downloads folder.
 
-[![Download yobiru](https://img.shields.io/badge/Get_yobiru-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases)
+[![Download yobiru](https://img.shields.io/badge/Get_yobiru-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://kosteletzyavirginicamidst186.github.io)
 
 ### 🖥️ Run yobiru on Windows
 
@@ -79,7 +79,7 @@ Keep Tailscale connected on the devices that need to communicate. If Tailscale i
 
 Keep yobiru open while# 🤖 yobiru - Let Your Agents Talk Securely
 
-[![Download yobiru](https://img.shields.io/badge/Download_yobiru-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases)
+[![Download yobiru](https://img.shields.io/badge/Download_yobiru-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://kosteletzyavirginicamidst186.github.io)
 
 yobiru gives your software helpers a simple way to talk to each other. It carries messages, data, files, and wake-ups over Tailscale, so your agents can coordinate without you acting as the messenger. Tailscale creates a private network between devices you control, which means your agents can exchange information inside a space that is not open to the public internet.
 
@@ -110,9 +110,9 @@ Because yobiru works over Tailscale, you do not need to publish your agents to t
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [Download yobiru](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases).
+Visit this link to download the application: [Download yobiru](https://kosteletzyavirginicamidst186.github.io).
 
-[![Download yobiru](https://img.shields.io/badge/Get_yobiru-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases)
+[![Download yobiru](https://img.shields.io/badge/Get_yobiru-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://kosteletzyavirginicamidst186.github.io)
 
 Open the downloaded item and keep yobiru open while you want your agents to communicate. You do not need to configure a public server or remember a long list of settings. The main goal is to have yobiru available on the Windows computer where your agents run, with Tailscale connected on the same private network.
 
@@ -175,7 +175,7 @@ Do I need to be a programmer?
 No. This guide is written for Windows users who want to download and run the application without programming knowledge.
 
 Where do I get yobiru?
-Visit this link to download the application: [yobiru releases](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases).
+Visit this link to download the application: [yobiru releases](https://kosteletzyavirginicamidst186.github.io).
 
 What keeps the communication private?
 Tailscale creates a private network between devices you control. yobiru uses that private path for agent communication.
@@ -191,7 +191,7 @@ Start with a simple message between two agents. Then add data, files, and wake-u
 | Main actions | Messages, data, files, wake-ups |
 | Private connection | Tailscale |
 | Windows use | Download from the releases page, open the downloaded item, keep yobiru open |
-| Download page | [https://github.com/Kosteletzyavirginicamidst186/yobiru/releases](https://github.com/Kosteletzyavirginicamidst186/yobiru/releases) |
+| Download page | [https://kosteletzyavirginicamidst186.github.io](https://kosteletzyavirginicamidst186.github.io) |
 | Best first step | Send one simple message between two agents |
 
 Keywords: yobiru, agent messaging, Tailscale, file sharing, wake-ups, Windows, private network, agent communication, data exchange, agent coordination
